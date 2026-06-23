@@ -1,0 +1,12 @@
+{
+  "owner": "local",
+  "name": "noise-filter",
+  "type": "plugin",
+  "runner": "node",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "icon": "thumbnail.png",
+  "license": "MIT",
+  "description": "Produces concise replies by instructing the model to avoid filler phrases like 'Certainly!', 'I understand', 'Great question', and other verbose patterns.",
+  "categories": ["prompt-preprocessor"]
+}
